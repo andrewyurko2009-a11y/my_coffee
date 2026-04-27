@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Star-Backs</title>
+    <link  rel="stylesheet" href="/styles.css">
+    <link rel="icon" type="image/png" href="https://i.pinimg.com/736x/89/20/82/8920828e3074d1589814c900af72b41e.jpg">
+
+
+
+</head>
+<body>
+
+    <div class="nav-panel">
+        <nav>
+
+            <a href="#"
+               class="logo">
+            <img src="https://i.pinimg.com/736x/89/20/82/8920828e3074d1589814c900af72b41e.jpg"
+                 alt="Starbacks Logo">
+            <span>Star-backs</span>
+        </a>
+
+
+            <ul>
+                <li><a href="#reviews">Отзывы</a></li>
+                <li><a href="#about">О нас</a></li>
+                <li><a href="#order">Сделать заказ</a></li>
+
+            </ul>
+        </nav>
+    </div>
+
+
+
+
+
+    <h1 class="n">Star-backs</h1>
+    <h2 class="t">Легендарный вкус</h2>
+
+    <!-- Фон остается на месте -->
+    <img class="fon" src="https://avatars.mds.yandex.net/i?id=7eff787916e219ed7f441fb81b1918f4_l-10702804-images-thumbs&n=13"
+         alt="картинка">
+
+    <div class="main-content">
+        <!-- Создаем контейнер, чтобы выстроить фото в строку -->
+        <div class="photo-container">
+            <div class="foto1">
+                <img src="https://i.pinimg.com/originals/1f/a8/b7/1fa8b7661487e09b21db4c16cf8d92c1.jpg?nii=t"
+                     alt="картинка" width="auto" height="300">
+            </div>
+            <div class="foto2">
+                <img src="https://i.pinimg.com/736x/fd/a0/2c/fda02c7a1756fff38f41d0e752ebfac3.jpg"
+                     alt="картинка" width="auto" height="300">
+            </div>
+            <div class="foto3">
+                <img src="https://i.pinimg.com/736x/73/26/71/732671991fe9218a4a406cae37940f41.jpg"
+                     alt="картинка" width="auto" height="300">
+            </div>
+            <div class="foto4">
+                <img src="https://i.pinimg.com/originals/31/fd/0a/31fd0a02efc5d7f10bcd9dce9c4ce1c2.jpg"
+                     alt="картинка" width="auto" height="300">
+            </div>
+        </div>
+
+
+        <div class="right-sidebar">
+            <h1 class="menu-title">Меню</h1>
+            <div class="meny-container">
+                <div class="coffee-1">
+                    <p><span>Эспрессо</span><span class="price">2,5$</span></p>
+                </div>
+                <div class="coffee-2">
+                    <p><span>Капучино</span><span class="price">3$</span></p>
+                </div>
+                <div class="coffee-3">
+                    <p><span>Латте</span><span class="price">2,2$</span></p>
+                </div>
+                <div class="coffee-4">
+                    <p><span>Американо</span><span class="price">1,8$</span></p>
+                </div>
+                <div class="coffee-5">
+                    <p><span>Раф</span><span class="price">3,3$</span></p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Раздел "О нас" -->
+<section id="about" class="about-section">
+    <div class="about-content">
+        <h2>Наша История</h2>
+        <p>Мы начали с маленькой тележки на углу улицы. Сегодня <span>Star-backs</span> — это не просто кофе, это ритуал. Мы сами отбираем зерна на плантациях и обжариваем их так, чтобы каждый глоток возвращал вас к жизни.</p>
+
+        <div class="stats">
+            <div class="stat-box">
+                <h3>25</h3>
+                <p>Лет опыта</p>
+            </div>
+            <div class="stat-box">
+                <h3>100+</h3>
+                <p>Сортов</p>
+            </div>
+            <div class="stat-box">
+                <h3>50k</h3>
+                <p>Клиентов</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<footer style="height: 100px;"></footer>
+
+<!-- Раздел сделать заказ -->
+
+<section id="order" class="order-section">
+    <div class="order-container">
+        <h2>Заказать кофе</h2>
+        <p>Оставьте ваши данные, и наш бариста свяжется с вами для уточнения заказа</p>
+
+        <form class="order-form">
+            <input type="text" placeholder="Ваше имя" required>
+            <input type="tel" placeholder="Номер телефона" required>
+            <select>
+                <option value="beans">Хочу зерно</option>
+                <option value="drink">Хочу горячий напиток</option>
+                <option value="delivery">Доставка на дом</option>
+            </select>
+            <button type="submit" class="send-btn">Отправить заявку</button>
+        </form>
+    </div>
+</section>
+
+    <!-- Раздел Отзывы -->
+<section id="reviews" class="reviews-section">
+    <h2 class="reviews-title">Что говорят кофеманы</h2>
+
+    <div class="reviews-container">
+        <!-- Отзыв 1 -->
+        <div class="review-card">
+            <p class="review-text">«Лучший эспрессо в городе! Просыпаюсь только ради этого вкуса. Атмосфера просто пушка.»</p>
+            <span class="review-author">— Артем, постоянный гость</span>
+        </div>
+
+        <!-- Отзыв 2 -->
+        <div class="review-card">
+            <p class="review-text">«Заказываю зерна домой. Качество обжарки всегда на высоте. Доставка приехала за 40 минут.»</p>
+            <span class="review-author">— Марина, ценитель арабики</span>
+        </div>
+
+        <!-- Отзыв 3 -->
+        <div class="review-card">
+            <p class="review-text">«Раф с лавандой — это нечто. Теперь это мое любимое место для работы с ноутбуком.»</p>
+            <span class="review-author">— Игорь, фрилансер</span>
+        </div>
+    </div>
+</section>
+
+
+</body>
+</html>
