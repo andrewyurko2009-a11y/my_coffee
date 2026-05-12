@@ -1,3 +1,10 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+
 body {
     background-color: #000;
     margin: 0;
@@ -485,4 +492,61 @@ html {
     padding: 0;
     display: flex;
     list-style: none;
+}
+
+
+@media (max-width: 480px) {
+    /* 1. Убираем всё позиционирование "на глаз" (left/right) */
+    .n, .t, .main-content, .photo-container, .right-sidebar, .stats, .reviews-container {
+        position: static !important;
+        width: 100% !important;
+        margin: 10px 0 !important;
+        left: auto !important;
+        top: auto !important;
+        transform: none !important;
+        display: flex !important;
+        flex-direction: column !important;
+        align-items: center !important;
+    }
+
+    /* 2. Навигация */
+    .nav-panel ul {
+        display: flex !important;
+        flex-direction: row !important;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+    }
+
+    /* 3. Картинки (Кофе) */
+    .photo-container img {
+        width: 90% !important;
+        height: auto !important;
+        margin-bottom: 15px;
+    }
+
+    /* 4. Меню (Прайс) */
+    .meny-container {
+        width: 90% !important;
+    }
+    .meny-container p {
+        display: flex;
+        justify-content: space-between;
+        width: 100%;
+        font-size: 18px;
+        border-bottom: 1px solid rgba(255,255,255,0.2);
+        padding: 5px 0;
+    }
+
+    /* 5. Фон */
+    .fon {
+        position: fixed !important;
+        width: 100% !important;
+        height: 100% !important;
+        z-index: -1;
+        object-fit: cover;
+    }
+
+    /* 6. Скрываем пустые футеры, если они мешают */
+    footer { display: none; }
 }
